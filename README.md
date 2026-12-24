@@ -13,6 +13,27 @@ A free introductory course with ten hands-on lessons, fully commented examples, 
 - [Read the complete course](arduino-basics.md)
 - [Download all ten Arduino sketches](arduino-basics-sketches.zip)
 
+### Electronics Fundamentals
+
+Ten low-voltage DC circuit lessons with worked calculations, breadboard labs, a measurement workbook, and a two-button transistor indicator project.
+
+- [Read Electronics Fundamentals](electronics-fundamentals.md)
+- [Download the measurement workbook](electronics-workbook.csv)
+
+### Embedded C Programming
+
+Ten portable C11 lessons with commented programs, test cases, simulated ADC values, bit manipulation, ring buffers, and a sensor-status state machine.
+
+- [Read Embedded C Programming](embedded-c-programming.md)
+- [Download all ten C examples](embedded-c-examples.zip)
+
+### Digital Image Processing with Python
+
+Ten practical lessons using NumPy, Pillow and Matplotlib to process images, filter noise, segment regions, detect edges, and count objects.
+
+- [Read Digital Image Processing](digital-image-processing.md)
+- [Download Python examples and sample outputs](digital-image-processing-examples.zip)
+
 ## What we are building
 
 - Technical tutorials and learning materials in Arabic and English
@@ -26,4 +47,4 @@ Suggest topics or report issues through this repository. Contributions are welco
 
 ## Project status
 
-This repository is newly established. Arduino Basics is our first course. Additional resources and project documentation will be added as they are prepared and reviewed.
+This repository is newly established. Four introductory courses are available. Additional resources and project documentation will be added as they are prepared and reviewed.
