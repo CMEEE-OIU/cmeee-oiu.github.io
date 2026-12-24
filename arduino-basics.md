@@ -815,3 +815,19 @@ After the capstone, explore interrupts, I2C sensors, SPI, UART communication, se
 The sketches here were written for this course using the documented Arduino API. Course examples are educational; check component ratings and confirm behavior on your hardware.
 
 [Back to CMEEE](https://cmeee-oiu.github.io/)
+
+
+## Virtual learning companion: Robotics Lab
+
+[Open the Arduino UNO in Robotics Lab](https://robotics-lab-app.vercel.app/#uno).
+
+Robotics Lab provides interactive 3D models of eight controller boards. Rotate and zoom into the UNO to locate the microcontroller, USB connector, digital and analog headers, 5V and GND pins. Try the component-identification quiz and virtual assembly exercise. Its workbench also offers guided circuit missions and free wiring where those features are available.
+
+Suggested activities for this course:
+
+- Before Lesson 01, identify the microcontroller and USB connector.
+- Before Lessons 03–06, locate D2, D8, D9, A0, GND and 5V; compare them with the official UNO pinout.
+- Try the available LED and sensor missions, then build the lesson's actual circuit using the stated resistor values and wiring instructions.
+- Take the component quiz and try the virtual assembly challenge as a review.
+
+Use this resource for learning and planning. It does not replace the Arduino IDE, official documentation, or physical verification of your circuit. The workbench may be under development; feature availability can vary.
