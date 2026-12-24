@@ -13,6 +13,10 @@ A free introductory course with ten hands-on lessons, fully commented examples, 
 - [Read the complete course](arduino-basics.md)
 - [Download all ten Arduino sketches](arduino-basics-sketches.zip)
 
+### Companion resource: Robotics Lab
+
+[Open Robotics Lab — Arduino UNO](https://robotics-lab-app.vercel.app/#uno). Explore eight interactive 3D controller boards, rotate and inspect their components, identify parts in quizzes, and practice virtual board assembly. The workbench offers guided circuit activities and free wiring where available. Use it alongside Arduino Basics to learn component locations and pin connections before building on physical hardware. Virtual exercises do not verify your real circuit or replace the board's datasheet.
+
 ### Electronics Fundamentals
 
 Ten low-voltage DC circuit lessons with worked calculations, breadboard labs, a measurement workbook, and a two-button transistor indicator project.
